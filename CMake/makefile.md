@@ -1,0 +1,1 @@
+https://vanderoost.com/articles/2026/08/05/levels-of-effective-makefile-cheatsheet/

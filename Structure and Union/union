@@ -1,0 +1,25 @@
+// structure and function
+#include <stdio.h>
+
+union unionJob{
+    char name[40];
+    float salary;
+    int workno;
+}uJob;
+
+struct structJob{
+    char name[40];
+    float salary;
+    int workno;
+}sJob;
+int main(){
+    printf("size of union = %d byte\n",sizeof(uJob));
+    printf("size of struct = %d byte\n",sizeof(sJob));
+    return 0;
+}
+
+/*
+  struct *personPtr, person1
+  personPtr = personA
+&(person1.age) == &personPtr->age
+*/
